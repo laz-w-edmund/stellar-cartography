@@ -1,1 +1,1 @@
-# stellar-cartography
+Astronomical observations and navigation records from deep-space exploration
